@@ -1,2 +1,3 @@
 # distribution-4.0
-cek
+- Buat batas toleransi mutan P,L,T = 1cm
+- Buat logik rotasi box/muatan untuk optimalisasi muatan
